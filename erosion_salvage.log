@@ -1,0 +1,41 @@
+
+--- seed 0 ---
+  erosion s0 ep 1: masked-acc 0.881
+  erosion s0 ep 2: masked-acc 0.894
+  erosion s0 ep 3: masked-acc 0.898
+  erosion s0 total 68.8s
+  softmax s0 ep 1: masked-acc 0.877
+  softmax s0 ep 2: masked-acc 0.891
+  softmax s0 ep 3: masked-acc 0.893
+  softmax s0 total 65.7s
+  seed 0: erosion acc 0.8996 nll 0.3166  | softmax acc 0.8946 nll 0.3277
+
+--- seed 1 ---
+  erosion s1 ep 1: masked-acc 0.879
+  erosion s1 ep 2: masked-acc 0.894
+  erosion s1 ep 3: masked-acc 0.897
+  erosion s1 total 68.9s
+  softmax s1 ep 1: masked-acc 0.873
+  softmax s1 ep 2: masked-acc 0.890
+  softmax s1 ep 3: masked-acc 0.892
+  softmax s1 total 65.5s
+  seed 1: erosion acc 0.8992 nll 0.3163  | softmax acc 0.8942 nll 0.3335
+
+--- seed 2 ---
+  erosion s2 ep 1: masked-acc 0.880
+  erosion s2 ep 2: masked-acc 0.895
+  erosion s2 ep 3: masked-acc 0.898
+  erosion s2 total 67.6s
+  softmax s2 ep 1: masked-acc 0.872
+  softmax s2 ep 2: masked-acc 0.890
+  softmax s2 ep 3: masked-acc 0.892
+  softmax s2 total 64.0s
+  seed 2: erosion acc 0.9003 nll 0.3108  | softmax acc 0.8941 nll 0.3338
+
+=== 3-seed summary ===
+  erosion  acc 0.8997 ± 0.0004  NLL 0.3146
+  softmax  acc 0.8943 ± 0.0002  NLL 0.3317
+  delta: acc +0.0054   nll -0.0171  (nll: more negative is better)
+
+=== VERDICT ===
+  >> SALVAGED: erosion consistently beats softmax-iter in the generative setting.
